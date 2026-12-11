@@ -22,8 +22,8 @@ The requirements below provide such guidance, specifying in more detail the step
 and user-friendly implementations of the [=Dataset Register=]. The goal is to help both users and vendors.
 
 Heritage institutions can use these requirements during procurement as a checklist
-to evaluate [=collection management systems=], or to encourage their current [=vendor=] to offer the
-functionality described here.
+to evaluate [=collection management systems=]. Institutions and user groups can also use them
+to encourage their current [=vendor=] to offer the functionality described here.
 
 This document is a counterpart to [[nde-network-of-terms-implementations]], which provides similar guidance
 for implementing the Network of Terms API.
