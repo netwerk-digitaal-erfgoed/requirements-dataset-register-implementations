@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/netwerk-digitaal-erfgoed/requirements-dataset-register-implementations/compare/0.2.0...0.2.1) (2026-12-11)
+
+
+### Documentation
+
+* mention user groups alongside institutions ([#9](https://github.com/netwerk-digitaal-erfgoed/requirements-dataset-register-implementations/issues/9)) ([07a6662](https://github.com/netwerk-digitaal-erfgoed/requirements-dataset-register-implementations/commit/07a666234818c215ca5e049b0a6d5e3f8129a0bc))
+
 ## [0.2.0](https://github.com/netwerk-digitaal-erfgoed/requirements-dataset-register-implementations/compare/0.1.1...0.2.0) (2026-04-16)
 
 
